@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Taniska Kumari</title>
+  <!-- Editorial Font Pairing -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <!-- Link to your external CSS file -->
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- 1. RESPONSIVE NAVIGATION BAR -->
+  <header class="navbar" id="navbar">
+    <div class="container nav-container">
+      <a href="#" class="logo">
+        <span class="logo-dot"></span>
+        <span>Taniska Kumari.dev</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links">
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact" class="nav-cta">Get in Touch</a>
+      </nav>
+
+      <!-- Mobile Hamburger Button -->
+      <button class="menu-toggle" id="menu-toggle" aria-label="Toggle navigation">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 2. HERO SECTION -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+        <div class="status-badge">
+          <span class="pulse-dot"></span>
+          <span>Open to Frontend & Software Engineering Roles</span>
+        </div>
+        <h1 class="hero-title">
+          Crafting resilient web experiences with <span class="italic-accent">precision</span> &amp; clarity.
+        </h1>
+        <p class="hero-intro">
+          Hi, I’m <strong>Taniska Kumari</strong>—a frontend-focused full-stack developer. I build fast, accessible, and responsive web applications using clean HTML5, modern CSS architecture, and JavaScript.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Selected Work</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+
+      <div class="hero-image-wrapper reveal">
+        <div class="hero-image-card">
+          <!-- Replace with src="assets/profile.jpg" once you add your photo -->
+          <img
+            src="images/20250118_160230.jpg"
+            alt="Taniska Kumari Profile Photo"
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. ABOUT ME SECTION -->
+    <section id="about" class="section border-top">
+      <div class="container about-grid">
+        <div class="section-header reveal">
+          <span class="section-tag">01 / ABOUT ME</span>
+          <h2>Engineering with an eye for typography &amp; usability.</h2>
+        </div>
+
+        <div class="about-body reveal">
+          <p>
+            My interest in web development started with noticing the difference between cluttered websites and ones that feel quiet, fast, and intuitive. That curiosity still drives how I approach software today as a 3rd-year B.Tech CSD undergraduate at Dr. B.C. Roy Engineering College.
+          </p>
+          <p>
+            I enjoy taking complex requirements and translating them into structured, responsive interfaces using modern HTML5, CSS, and JavaScript—paying close attention to layout clarity, performance, and clean code structure.
+          </p>
+
+          <div class="stat-card">
+  <div class="stat-top-row">
+    <span class="stat-number">10+</span>
+  </div>
+  <span class="stat-label">Orchestrated projects</span>
+</div>
+            <a href="https://www.linkedin.com/in/taniska-kumari/" target="_blank" rel="noopener" class="stat-card stat-card-link" aria-label="View LinkedIn Profile">
+  <div class="stat-top-row">
+    <span class="stat-number">1,000+</span>
+    <img src="images/linkedin-logo-linkedin-symbol-linkedin-icon-free-free-vector.jpg" alt="LinkedIn" class="stat-icon-png" />
+  </div>
+  <span class="stat-label">Weekly Impressions &nearr;</span>
+</a>
+
+<!-- Card 3: GitHub -->
+<a href="https://github.com/Taniska198" target="_blank" rel="noopener" class="stat-card stat-card-link" aria-label="View GitHub Profile">
+  <div class="stat-top-row">
+    <span class="stat-number">90 days</span>
+    <img src="images/th.jpeg" alt="GitHub" class="stat-icon-png" />
+  </div>
+  <span class="stat-label">Explore GitHub &nearr;</span>
+</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EDUCATION SECTION (3 Academic Cards) -->
+    <section id="education" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / EDUCATION</span>
+          <h2>Academic Background</h2>
+        </div>
+
+        <div class="education-grid">
+          <!-- Card 1: B.Tech -->
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <img src="images/durgapurbcrec_logo.jpeg" alt="BCREC Logo" class="edu-logo" >
+              <div class="edu-emblem" aria-hidden="true">BCREC</div>
+              <span class="edu-year">2024 – 2028</span>
+            </div>
+            <h3>Dr. B.C.Roy Engineering College, durgapur</h3>
+            <p class="edu-degree">Bachelor of Technology (B.Tech)</p>
+            <p class="edu-stream">Computer Science &amp; Design • 3rd Year (5th Sem)</p>
+            <div class="edu-score">
+              <span>Current CGPA</span>
+              <strong>8.84 / 10</strong>
+            </div>
+          </article>
+
+          <!-- Card 2: Class 12 -->
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <img src="images/Screenshot 2026-12-06 194045.png" alt="BCREC Logo" class="edu-logo" >
+              <span class="edu-year">2021 – 2023</span>
+            </div>
+            <h3>The Pentecostal Assembly School</h3>
+            <p class="edu-degree">Class XII</p>
+            <p class="edu-stream">CBSE Board • Science(PCM) Stream</p>
+            <div class="edu-score">
+              <span>Aggregate Score</span>
+              <strong>80.20%</strong>
+            </div>
+          </article>
+
+          <!-- Card 3: Class 10 -->
+          <article class="edu-card reveal">
+            <div class="edu-top">
+              <img src="images/images.jpeg" alt="BCREC Logo" class="edu-logo" >
+              <div class="edu-emblem" aria-hidden="true">X</div>
+              <span class="edu-year">2018 – 2021</span>
+            </div>
+            <h3>DAV Public School Name</h3>
+            <p class="edu-degree">Class X</p>
+            <p class="edu-stream">CBSE Board</p>
+            <div class="edu-score">
+              <span>Aggregate Score</span>
+              <strong>87.20%</strong>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+    
+    <section id="skills" class="section border-top">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">02 / TECHNICAL STACK</span>
+          <h2>Tools &amp; Technologies</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal">
+            <span class="card-index">01</span>
+            <h3>Frontend Core</h3>
+            <p>Semantic document structure, responsive grid layouts, and interactive DOM scripting.</p>
+            <div class="tag-group">
+              <span>HTML5</span>
+              <span>CSS3</span>
+              <span>Flexbox &amp; Grid</span>
+              <span>JavaScript ES6+</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="card-index">02</span>
+            <h3>Modern Frameworks</h3>
+            <p>Reusable UI component architecture and scalable client-side state management.</p>
+            <div class="tag-group">
+              <span>React.js</span>
+              <span>Tailwind CSS</span>
+              <span>Next.js</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="card-index">03</span>
+            <h3>Backend &amp; Databases</h3>
+            <p>Designing RESTful APIs, server logic, and structured data persistence.</p>
+            <div class="tag-group">
+              <span>Node.js</span>
+              <span>Express</span>
+              <span>PostgreSQL</span>
+              <span>MongoDB</span>
+            </div>
+          </div>
+
+          <div class="skill-card reveal">
+            <span class="card-index">04</span>
+            <h3>Workflow &amp; Deployment</h3>
+            <p>Version control, automated CI/CD builds, and cloud edge hosting.</p>
+            <div class="tag-group">
+              <span>Git &amp; GitHub</span>
+              <span>VS Code</span>
+              <span>Vercel</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section border-top">
+      <div class="container">
+        <div class="projects-top-bar reveal">
+          <div class="section-header">
+            <span class="section-tag">03 / SELECTED WORK</span>
+            <h2>Featured Projects</h2>
+          </div>
+          <a href="https://github.com/Taniska198" target="_blank" rel="noopener" class="text-link">
+            Explore GitHub &rarr;
+          </a>
+        </div>
+
+        <div class="projects-grid">
+
+          <article class="project-card reveal">
+            <div class="project-banner" style="background-image: url('https://m.media-amazon.com/images/I/71oHo9mAtuL._AC_UF1000,1000_QL80_.jpg');">
+              <span>01 // HABIT TRACKER</span>
+            </div>
+            <div class="project-content">
+              <h3>Habit Tracker</h3>
+              <p>
+                A simple terminal based yet effective habit-tracking application that helps users build positive routines and monitor their progress over time.
+              </p>
+              <div class="project-tech">
+                <span>Python</span> • <span>JSON</span> • <span>Matplotlib</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="#" class="demo-link">Live Demo &nearr;</a>
+              <a href="https://github.com/Taniska198/Habit-Tracker" target="_blank" rel="noopener noreferrer" class="code-link">Source Code</a>
+            </div>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project-card reveal">
+            <div class="project-banner" style="background-image: url('images/120928214.avif');">
+              <span>02 // SAIL PROJECT</span>
+            </div>
+            <div class="project-content">
+              <h3> Industrial Operations Analytics Dashboard-- SAIL</h3>
+              <p>
+               AI-powered Industrial Operations Analytics Dashboard for steel manufacturing, built with Python, Flask, Pandas, Matplotlib, Scikit-learn, and SQLite to provide data analytics, interactive dashboards, industrial analytics, production forecasting, and data-driven operational insights.
+              </p>
+              <div class="project-tech">
+                <span>React</span> • <span>SQLite</span> • <span>REST API</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="#" class="demo-link">Live Demo &nearr;</a>
+              <a href="https://github.com/Taniska198/Sail-Project" target="_blank" rel="noopener noreferrer" class="code-link">Source Code</a>
+            </div>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project-card reveal">
+            <div class="project-banner" style="background-image: url('images/Screenshot 2026-11-14 211002.png');">
+              <span>03 // TYPECRAFT EDITOR</span>
+            </div>
+            <div class="project-content">
+              <h3>TypeCraft Markdown Studio</h3>
+              <p>
+                Split-pane Markdown writing tool with live HTML preview, keyboard shortcuts, word-count telemetry, and one-click file export.
+              </p>
+              <div class="project-tech">
+                <span>HTML5</span> • <span>Flexbox</span> • <span>Vanilla JS</span>
+              </div>
+            </div>
+            <div class="project-footer">
+              <a href="#" class="demo-link">Live Demo &nearr;</a>
+              <a href="#" class="code-link">Source Code</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. CONTACT SECTION -->
+    <section id="contact" class="section border-top">
+      <div class="container contact-grid">
+        <div class="contact-info reveal">
+          <span class="section-tag">04 / CONTACT</span>
+          <h2>Let’s build something meaningful together.</h2>
+          <p>
+            Have a project in mind, an internship opportunity, or feedback on my work? Fill out the form and I’ll respond within 24 hours.
+          </p>
+          <div class="contact-details">
+            <p><strong>Email:</strong> taniska.kumari41@gmail.com</p>
+            <p><strong>Location:</strong> India (IST)</p>
+          </div>
+        </div>
+
+        <form class="contact-form reveal" id="contact-form">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Jane Doe" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="jane@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="subject">Subject</label>
+            <input type="text" id="subject" name="subject" placeholder="Project Collaboration / Hiring" required />
+          </div>
+
+          <div class="form-group">
+            <label for="message">Message</label>
+            <textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary">Send Message</button>
+          <p class="form-feedback" id="form-feedback" role="status"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- 7. PROFESSIONAL FOOTER -->
+  <footer class="footer">
+    <div class="container footer-container">
+      <p>&copy; 2026 Taniska Kumari. Crafted with HTML5, CSS3, Flexbox &amp; Grid.</p>
+      <div class="social-links">
+        <a href="https://github.com/Taniska198" target="_blank" rel="noopener">GitHub</a>
+        <a href="https://www.linkedin.com/in/taniska-kumari/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
